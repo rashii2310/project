@@ -34,7 +34,8 @@ pipeline {
         stage("Deploy") {
             steps {
                 echo "this is deploying the code"
-\                sh "docker compose down && docker compose up -d --build"
+                sh "docker compose down"
+\               sh "docker compose down && docker compose up -d --build"
             }
         }
     }
